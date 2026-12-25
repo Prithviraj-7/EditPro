@@ -70,6 +70,7 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
         <nav aria-label="Primary" className="hidden md:flex items-center gap-7">
           <a
             href="/"
+            aria-current={currentPath === '/' ? 'page' : undefined}
             onClick={(e) => {
               e.preventDefault();
               onNavigate('/');
@@ -106,6 +107,7 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
                     <a
                       key={item.path}
                       role="menuitem"
+                      aria-current={active ? 'page' : undefined}
                       href={item.path}
                       onClick={(e) => {
                         e.preventDefault();
@@ -128,6 +130,7 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
 
           <a
             href="/resources"
+            aria-current={currentPath === '/resources' ? 'page' : undefined}
             onClick={(e) => {
               e.preventDefault();
               onNavigate('/resources');
@@ -139,6 +142,7 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
 
           <a
             href="/blog"
+            aria-current={currentPath.startsWith('/blog') ? 'page' : undefined}
             onClick={(e) => {
               e.preventDefault();
               onNavigate('/blog');
@@ -150,6 +154,7 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
 
           <a
             href="/about"
+            aria-current={currentPath === '/about' ? 'page' : undefined}
             onClick={(e) => {
               e.preventDefault();
               onNavigate('/about');

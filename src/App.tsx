@@ -18,8 +18,16 @@ import { LegalPages } from './pages/LegalPages';
 import { PortfolioPage } from './pages/PortfolioPage';
 import { ResourcesPage } from './pages/ResourcesPage';
 
+function normalizePath(raw: string): string {
+  const clean = (raw || '/').split('?')[0] || '/';
+  if (clean.length > 1 && clean.endsWith('/')) {
+    return clean.slice(0, -1);
+  }
+  return clean;
+}
+
 export default function App() {
-  const [pathname, setPathname] = useState<string>(() => window.location.pathname || '/');
+  const [pathname, setPathname] = useState<string>(() => normalizePath(window.location.pathname));
   const [projects, setProjects] = useState<PortfolioProject[]>([]);
   const [posts, setPosts] = useState<ContentPost[]>([]);
   const [ads, setAds] = useState<AdPlacementConfig[]>(FALLBACK_AD_CONFIG);
@@ -59,7 +67,7 @@ export default function App() {
 
   // Listen to browser back/forward navigation
   useEffect(() => {
-    const onPop = () => setPathname(window.location.pathname || '/');
+    const onPop = () => setPathname(normalizePath(window.location.pathname));
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
   }, []);
@@ -71,10 +79,11 @@ export default function App() {
   }, [pathname]);
 
   const navigate = useCallback((nextPath: string) => {
-    if (nextPath !== window.location.pathname) {
-      window.history.pushState({}, '', nextPath);
+    const target = normalizePath(nextPath);
+    if (target !== normalizePath(window.location.pathname)) {
+      window.history.pushState({}, '', target);
     }
-    setPathname(nextPath);
+    setPathname(target);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 

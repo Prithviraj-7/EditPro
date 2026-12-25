@@ -1,5 +1,6 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import type {
   AdPlacementConfig,
@@ -10,7 +11,11 @@ import type {
 } from '../shared/types.ts';
 import { DEFAULT_AD_CONFIG, INITIAL_POSTS, INITIAL_PROJECTS } from './seed.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+// Vercel serverless deployment mounts project files read-only; use os.tmpdir() there.
+const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
+const DATA_DIR = IS_SERVERLESS
+  ? path.join(os.tmpdir(), 'editpro-data')
+  : path.resolve(process.cwd(), 'data');
 const STORE_PATH = path.join(DATA_DIR, 'editpro-store.json');
 export const UPLOADS_DIR = path.join(DATA_DIR, 'uploads');
 
@@ -22,12 +27,17 @@ const SESSION_SECRET =
 
 const TOKEN_TTL_MS = 1000 * 60 * 60 * 12; // 12 hours
 
-function ensureDirs(): void {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  if (!fs.existsSync(UPLOADS_DIR)) {
-    fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+function ensureDirs(): boolean {
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+    if (!fs.existsSync(UPLOADS_DIR)) {
+      fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+    }
+    return true;
+  } catch {
+    return false;
   }
 }
 
@@ -76,11 +86,15 @@ export function loadStore(): EditProStoreData {
 }
 
 export function saveStore(data: EditProStoreData): void {
-  ensureDirs();
-  const tempPath = `${STORE_PATH}.${crypto.randomBytes(6).toString('hex')}.tmp`;
-  fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf8');
-  fs.renameSync(tempPath, STORE_PATH);
   cachedStore = data;
+  if (!ensureDirs()) return;
+  try {
+    const tempPath = `${STORE_PATH}.${crypto.randomBytes(6).toString('hex')}.tmp`;
+    fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf8');
+    fs.renameSync(tempPath, STORE_PATH);
+  } catch {
+    // Keep updated data in memory if the runtime filesystem is read-only
+  }
 }
 
 // --- Password Hashing (scrypt + timingSafeEqual) ---
