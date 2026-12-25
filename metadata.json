@@ -1,0 +1,6 @@
+{
+  "name": "EditPro",
+  "description": "Dark-mode creative portfolio, video editing showcase, thumbnail design gallery, UGC ads archive, free editing resources, tutorials, and admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

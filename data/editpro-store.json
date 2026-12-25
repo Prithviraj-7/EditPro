@@ -1,0 +1,478 @@
+{
+  "adminHash": null,
+  "projects": [
+    {
+      "id": "proj-night-runner",
+      "slug": "night-runner-documentary-edit",
+      "title": "Night Runner Documentary Cut",
+      "category": "video-editing",
+      "shortDescription": "Fast-paced 4-minute athlete story combining rhythmic match cuts, layered sound design, and moody blue-hour color grading.",
+      "challenge": "The raw footage was shot across three overcast evenings with mismatched exposure and ambient traffic noise. The creator needed a hook-driven opening that kept viewers watching through the quieter middle interviews.",
+      "approach": "Built an audio-first assembly separating voiceover clarity from street ambience, introduced tempo-matched J-cuts between running strides and breathing tracks, and unified all shots under a subtle cyan-and-violet shadow grade.",
+      "outcome": "Delivered a master 4K cut, a 60-second vertical trailer, and reusable color presets for the creator’s upcoming training series.",
+      "clientLabel": "Independent Fitness Creator",
+      "year": "2026",
+      "durationOrFormat": "4K · 04:18 Master",
+      "deliverables": [
+        "4K Main Documentary Edit",
+        "60s Vertical Teaser",
+        "Custom Sound Design Stems",
+        "Rec.709 LUT Pack"
+      ],
+      "tools": [
+        "DaVinci Resolve",
+        "Premiere Pro",
+        "Audition"
+      ],
+      "imageUrl": "/src/assets/images/portfolio_video_color_1798198667378.jpg",
+      "visualVariant": "image",
+      "externalUrl": "",
+      "featured": true,
+      "publishedAt": "2026-11-12",
+      "sortOrder": 1
+    },
+    {
+      "id": "proj-cinema-lens-thumb",
+      "slug": "cinema-optics-youtube-thumbnail-pack",
+      "title": "Cinema Optics Thumbnail Series",
+      "category": "thumbnails",
+      "shortDescription": "High-contrast dark-studio thumbnail system designed to stay legible at mobile feed sizes while elevating channel consistency.",
+      "challenge": "A gear-review YouTube channel had visually crowded thumbnails competing with video titles, making mobile browsing difficult and diluting the channel aesthetic.",
+      "approach": "Stripped each frame down to a single focal hero object against deep obsidian backgrounds, added dual-rim key lighting separating subject from backdrop, and reserved generous negative space for clean three-word title tests.",
+      "outcome": "Delivered a repeatable 12-template Photoshop system enabling the creator to refresh thumbnails in minutes per upload.",
+      "clientLabel": "Tech & Camera Channel",
+      "year": "2026",
+      "durationOrFormat": "1280 × 720 · PSD System",
+      "deliverables": [
+        "6 Flagship Thumbnails",
+        "A/B Lighting Variants",
+        "Modular Layer Templates",
+        "Typography Guide"
+      ],
+      "tools": [
+        "Photoshop",
+        "Blender",
+        "Lightroom"
+      ],
+      "imageUrl": "/src/assets/images/portfolio_thumbnail_design_1798198668694.jpg",
+      "visualVariant": "image",
+      "externalUrl": "",
+      "featured": true,
+      "publishedAt": "2026-10-28",
+      "sortOrder": 2
+    },
+    {
+      "id": "proj-studio-headphones-ugc",
+      "slug": "acoustic-headphones-ugc-launch-ad",
+      "title": "Studio Audio UGC Launch Ad",
+      "category": "ugc-ads",
+      "shortDescription": "Hook-led product showcase pairing crisp tactile macro stills, tight pacing, and clear value callouts built for paid social feeds.",
+      "challenge": "Product launch creatives needed to feel authentic rather than overly corporate while communicating build quality and acoustic isolation inside the first three seconds.",
+      "approach": "Structured the edit around three interchangeable visual hooks, framed matte hardware textures against basalt stone with controlled edge light, and timed minimal on-screen caption cues to silent autoplay behavior.",
+      "outcome": "Delivered three hook variations across 9:16, 4:5, and 1:1 aspect ratios ready for organic reels and paid media testing.",
+      "clientLabel": "Direct-to-Consumer Audio Brand",
+      "year": "2026",
+      "durationOrFormat": "9:16 & 4:5 · 30s Cuts",
+      "deliverables": [
+        "3 Hook-Variation Cuts",
+        "Silent-Autoplay Captions",
+        "Product Stills Retouch",
+        "Square & Story Exports"
+      ],
+      "tools": [
+        "After Effects",
+        "Premiere Pro",
+        "Photoshop"
+      ],
+      "imageUrl": "/src/assets/images/portfolio_ugc_product_1798198667446.jpg",
+      "visualVariant": "image",
+      "externalUrl": "",
+      "featured": true,
+      "publishedAt": "2026-10-09",
+      "sortOrder": 3
+    },
+    {
+      "id": "proj-glass-ribbon-motion",
+      "slug": "creator-brand-social-motion-kit",
+      "title": "Refracted Motion Social Kit",
+      "category": "social-media",
+      "shortDescription": "Cohesive dark-mode motion transitions, lower thirds, and announcement loops for a creator’s cross-platform rebrand.",
+      "challenge": "The client posted across YouTube, Instagram, and X with clashing visual frames that failed to reinforce a unified creative identity.",
+      "approach": "Developed a minimal smoked-glass motif with restrained violet and neon-blue rim lighting, exporting lightweight loops and modular carousel templates that load crisply across feeds.",
+      "outcome": "Unified channel bumpers, quote carousels, and announcement cards under one fast-to-use toolkit.",
+      "clientLabel": "Design & Motion Creator",
+      "year": "2026",
+      "durationOrFormat": "1080 × 1920 & 4:5 Kit",
+      "deliverables": [
+        "Animated Stinger Transitions",
+        "8 Carousel Frame Layouts",
+        "Minimal Lower Thirds",
+        "Export Presets"
+      ],
+      "tools": [
+        "After Effects",
+        "Figma",
+        "Media Encoder"
+      ],
+      "imageUrl": "/src/assets/images/portfolio_social_motion_1798198670284.jpg",
+      "visualVariant": "image",
+      "externalUrl": "",
+      "featured": true,
+      "publishedAt": "2026-09-24",
+      "sortOrder": 4
+    },
+    {
+      "id": "proj-grading-suite-reel",
+      "slug": "creator-channel-retention-edit",
+      "title": "Long-Form Essay Retention Edit",
+      "category": "video-editing",
+      "shortDescription": "Structured 16-minute video essay balancing clean visual chapter breaks, archival overlays, and calm documentary pacing.",
+      "challenge": "Long-form commentary videos suffered from flat mid-roll pacing when the speaker stayed on a single static talking-head angle for several minutes.",
+      "approach": "Designed subtle chapter title cards, paced punch-ins to natural vocal emphasis rather than frantic jump cuts, and layered gentle atmospheric sound cues between argument shifts.",
+      "outcome": "Transformed a single-camera studio recording into a crisp, magazine-style visual essay with zero distracting gimmicks.",
+      "clientLabel": "Productivity Essay Channel",
+      "year": "2026",
+      "durationOrFormat": "4K · 16:40 Essay",
+      "deliverables": [
+        "Full Timeline Assembly",
+        "Custom Chapter Bumpers",
+        "Audio Noise Cleanup",
+        "Thumbnail Frame Grabs"
+      ],
+      "tools": [
+        "Premiere Pro",
+        "After Effects",
+        "DaVinci Resolve"
+      ],
+      "imageUrl": "/src/assets/images/hero_editing_suite_1798198667960.jpg",
+      "visualVariant": "image",
+      "externalUrl": "",
+      "featured": false,
+      "publishedAt": "2026-09-10",
+      "sortOrder": 5
+    },
+    {
+      "id": "proj-minimal-thumb-grid",
+      "slug": "minimal-typography-thumbnail-study",
+      "title": "Editorial Thumbnail Concept Study",
+      "category": "thumbnails",
+      "shortDescription": "Series of typography-led thumbnail studies testing visual contrast ratios and one-second readability on dark and light feeds.",
+      "challenge": "Educational videos often rely on busy screenshots that fail to signal value at small preview sizes.",
+      "approach": "Applied strict two-value contrast hierarchy, bold geometric letterforms, and single-axis alignment grids to keep message clarity instantaneous.",
+      "outcome": "Built a practical reference pack for testing thumbnail concepts before committing to full shoot lighting.",
+      "clientLabel": "EditPro Personal Study",
+      "year": "2026",
+      "durationOrFormat": "1280 × 720 · Concept Pack",
+      "deliverables": [
+        "6 Composition Grids",
+        "Contrast Checklist",
+        "Mobile Size Mockups"
+      ],
+      "tools": [
+        "Photoshop",
+        "Figma"
+      ],
+      "imageUrl": "",
+      "visualVariant": "thumbnail-frame",
+      "externalUrl": "",
+      "featured": false,
+      "publishedAt": "2026-08-29",
+      "sortOrder": 6
+    },
+    {
+      "id": "proj-desk-ugc-storyboard",
+      "slug": "workspace-essentials-ugc-storyboard",
+      "title": "Desk Gear UGC Ad Storyboard",
+      "category": "ugc-ads",
+      "shortDescription": "Modular 20-second storyboard architecture mapping hook frames, benefit demonstrations, and clean product close-ups.",
+      "challenge": "Short-form creators needed a repeatable visual blueprint to shoot crisp B-roll quickly in a compact home desk setup.",
+      "approach": "Mapped shot duration, camera distance, natural lighting notes, and concise on-screen copy slots into a streamlined production timeline.",
+      "outcome": "Reduced creator reshoot cycles and gave brands a predictable short-form deliverable structure.",
+      "clientLabel": "Solo Productivity Brand",
+      "year": "2026",
+      "durationOrFormat": "9:16 · 20s Framework",
+      "deliverables": [
+        "Shot-by-Shot Storyboard",
+        "Pacing Blueprint",
+        "Caption Safe-Zone Guide"
+      ],
+      "tools": [
+        "Premiere Pro",
+        "Figma"
+      ],
+      "imageUrl": "",
+      "visualVariant": "ugc-storyboard",
+      "externalUrl": "",
+      "featured": false,
+      "publishedAt": "2026-08-14",
+      "sortOrder": 7
+    },
+    {
+      "id": "proj-social-carousel-system",
+      "slug": "dark-mode-carousel-template-pack",
+      "title": "Creator Carousel Grid System",
+      "category": "social-media",
+      "shortDescription": "Clean 7-slide dark-mode carousel structure engineered for educational breakdowns and software tips on social feeds.",
+      "challenge": "Technical editing tips felt cramped when squeezed into single square graphics.",
+      "approach": "Built modular typographic slide blocks with consistent margins, visual rhythm markers, and unobtrusive directional cues.",
+      "outcome": "Enabled rapid publishing of weekly educational carousels with strong visual consistency.",
+      "clientLabel": "EditPro Creative Archive",
+      "year": "2026",
+      "durationOrFormat": "1080 × 1350 · 7-Slide Grid",
+      "deliverables": [
+        "7 Modular Slide Layouts",
+        "Typography Hierarchy Sheet",
+        "Export Workflow"
+      ],
+      "tools": [
+        "Figma",
+        "Photoshop"
+      ],
+      "imageUrl": "",
+      "visualVariant": "motion-grid",
+      "externalUrl": "",
+      "featured": false,
+      "publishedAt": "2026-07-30",
+      "sortOrder": 8
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-pacing-hooks",
+      "slug": "first-five-seconds-video-pacing",
+      "kind": "resource",
+      "category": "Video Editing Tips",
+      "title": "Structuring the First 5 Seconds for Stronger Viewer Retention",
+      "summary": "A practical framework for cutting filler intros, starting mid-action, and aligning visual proof with your opening sentence.",
+      "body": [
+        "Most viewer drop-off happens before your title card finishes animating. Open immediately on the clearest promise or visual frame in the project, leaving brand logos and greetings behind you.",
+        "Use audio momentum to carry the first transition. Allowing the opening line of narration or room ambience to begin half a second before the picture cut pulls attention forward effortlessly.",
+        "Aim for visual progression every two to four seconds during the opening hook—either through a deliberate framing change, a subtle overlay graphic, or a crisp B-roll cutaway that reinforces the spoken claim."
+      ],
+      "readTime": "4 min read",
+      "imageUrl": "/src/assets/images/portfolio_video_color_1798198667378.jpg",
+      "visualVariant": "image",
+      "featured": true,
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "id": "post-thumb-hierarchy",
+      "slug": "three-element-thumbnail-composition",
+      "kind": "resource",
+      "category": "Thumbnail Design Tutorials",
+      "title": "The Three-Element Rule for Clean YouTube Thumbnails",
+      "summary": "Why limiting every frame to one subject, one contrast background, and zero duplicate title text improves mobile clarity.",
+      "body": [
+        "Viewers scan thumbnails in a fraction of a second on small phone screens. Before adding arrows or outlines, verify that your concept works using at most three elements: focal subject, mood background, and optional 1–3 word punch text.",
+        "Separate your subject from the backdrop using tonal contrast rather than thick drop shadows. A soft rim light along the shoulder or product edge keeps dark-mode frames crisp without looking artificial.",
+        "Always zoom your canvas out to 15% width before exporting. If you have to squint to understand the story, simplify the background until the focal point reads instantly."
+      ],
+      "readTime": "5 min read",
+      "imageUrl": "/src/assets/images/portfolio_thumbnail_design_1798198668694.jpg",
+      "visualVariant": "image",
+      "featured": true,
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "id": "post-content-batching",
+      "slug": "solo-creator-weekly-editing-workflow",
+      "kind": "resource",
+      "category": "Content Creation Guides",
+      "title": "A Realistic Weekly Editing Checklist for Solo Creators",
+      "summary": "Organize ingest, selects, rough cuts, sound polish, and thumbnail ideation into focused blocks so uploads stop stalling.",
+      "body": [
+        "Context switching between scripting, shooting, editing, and color grading slows small creators down more than render times ever will. Batch tasks by mental mode whenever possible.",
+        "Day 1 handles folder structure, proxy generation, and string-outs. Day 2 focuses purely on story pacing without touching fonts or color wheels. Day 3 layers B-roll, sound design, and final export checks.",
+        "Save a master project template with pre-labeled bins (Footage, Audio, Graphics, Exports) and your preferred loudness target so every new video starts from a calm, repeatable baseline."
+      ],
+      "readTime": "6 min read",
+      "imageUrl": "",
+      "visualVariant": "timeline",
+      "featured": true,
+      "publishedAt": "2026-10-21"
+    },
+    {
+      "id": "post-social-hooks",
+      "slug": "short-form-visual-hook-ideas",
+      "kind": "resource",
+      "category": "Social Media Creative Ideas",
+      "title": "12 Low-Budget Visual Hook Ideas for Short-Form Ads & Reels",
+      "summary": "Simple framing techniques—hand-in-frame reveals, contrast cuts, and natural sound cues—you can shoot with one lamp.",
+      "body": [
+        "Strong short-form ads rarely need expensive cinema rigs. A clean before-and-after wipe triggered on a tabletop tap communicates transformation instantly with zero narration.",
+        "Pair a tight macro texture shot (fabric grain, brushed metal, keyboard press) directly with the first spoken benefit so the viewer hears and sees quality in tandem.",
+        "Keep captions strictly inside the central safe zone so platform buttons, usernames, and audio labels never block key words on vertical screens."
+      ],
+      "readTime": "4 min read",
+      "imageUrl": "/src/assets/images/portfolio_ugc_product_1798198667446.jpg",
+      "visualVariant": "image",
+      "featured": false,
+      "publishedAt": "2026-10-02"
+    },
+    {
+      "id": "post-beginner-audio",
+      "slug": "beginner-audio-cleanup-essentials",
+      "kind": "resource",
+      "category": "Beginner Editing Tutorials",
+      "title": "Audio First: Five Quick Fixes That Immediately Upgrade Beginner Edits",
+      "summary": "Learn basic EQ high-pass filtering, gentle compression, and music ducking so viewers keep watching even without 4K cameras.",
+      "body": [
+        "Audiences forgive soft lighting much faster than harsh, echoing audio. Start by applying a gentle high-pass filter around 80 Hz on dialogue tracks to strip rumble without thinning the voice.",
+        "Set background music significantly quieter than your intuition suggests—usually between -24 dB and -30 dB under spoken sections—so dialogue remains effortless on phone speakers.",
+        "Finish every project by checking integrated loudness against web delivery targets around -14 LUFS, keeping peaks safely below -1 dBTP to avoid distortion."
+      ],
+      "readTime": "5 min read",
+      "imageUrl": "",
+      "visualVariant": "ugc-storyboard",
+      "featured": false,
+      "publishedAt": "2026-09-18"
+    },
+    {
+      "id": "blog-dark-color-grading",
+      "slug": "building-clean-dark-mode-color-grades",
+      "kind": "blog",
+      "category": "Video Editing Tips",
+      "title": "How to Color Grade Dark Scenes Without Crushing Shadow Detail",
+      "summary": "Using waveforms, restrained teal-and-violet shadow splits, and subtle highlight roll-off to achieve moody yet readable imagery.",
+      "body": [
+        "Moody footage falls apart quickly when blacks are pushed straight to zero IRE. Always keep your waveform scope visible while pulling shadows down so texture in clothing, walls, and hair stays intact.",
+        "Instead of flooding the entire frame with neon tint, keep skin tones firmly neutral on the vectorscope and push cool blue or subtle violet strictly into mid-dark shadows and practical light reflections.",
+        "A mild film-style highlight roll-off prevents practical desk lamps and streetlights from clipping abruptly to harsh pure white, creating a calmer, more cinematic final image."
+      ],
+      "readTime": "7 min read",
+      "imageUrl": "/src/assets/images/hero_editing_suite_1798198667960.jpg",
+      "visualVariant": "image",
+      "featured": true,
+      "publishedAt": "2026-11-15"
+    },
+    {
+      "id": "blog-designing-ugc-creatives",
+      "slug": "why-simple-ugc-ads-outperform-overproduced-spots",
+      "kind": "blog",
+      "category": "Social Media Creative Ideas",
+      "title": "Why Restrained, Product-First UGC Creatives Often Hold Attention Longer",
+      "summary": "Notes on pacing, typography restraint, and swapping generic transitions for crisp product storytelling.",
+      "body": [
+        "Social feeds move fast, and flashy whip-pans paired with loud sound effects have become easy for viewers to tune out. Authenticity and clear problem-solution framing consistently win.",
+        "Give each product claim room to breathe with clean framing, legible typography, and one visual proof point per sentence.",
+        "When exporting variations for testing, change the opening three seconds decisively while holding the core explanation steady so you can learn which angle genuinely resonates."
+      ],
+      "readTime": "6 min read",
+      "imageUrl": "/src/assets/images/portfolio_social_motion_1798198670284.jpg",
+      "visualVariant": "image",
+      "featured": true,
+      "publishedAt": "2026-10-30"
+    },
+    {
+      "id": "blog-thumbnail-lighting",
+      "slug": "practical-rim-lighting-for-youtube-thumbnails",
+      "kind": "blog",
+      "category": "Thumbnail Design Tutorials",
+      "title": "Lighting Tricks That Separate Subjects on Dark YouTube Feeds",
+      "summary": "Simple two-light setups and post-production mask techniques to keep dark-themed thumbnails vivid without heavy halos.",
+      "body": [
+        "Because many viewers browse YouTube in dark mode, a black hoodie against a charcoal wall disappears immediately unless an intentional edge light traces the silhouette.",
+        "Aim a soft secondary light slightly behind your subject at a 45-degree angle—just strong enough to catch the jawline, camera lens rim, or headphones.",
+        "In Photoshop, use a subtle curve adjustment masked strictly to the background behind the focal object so tonal depth feels photographed rather than pasted together."
+      ],
+      "readTime": "5 min read",
+      "imageUrl": "",
+      "visualVariant": "thumbnail-frame",
+      "featured": false,
+      "publishedAt": "2026-10-12"
+    },
+    {
+      "id": "blog-timeline-organization",
+      "slug": "organizing-editing-projects-for-speed",
+      "kind": "blog",
+      "category": "Beginner Editing Tutorials",
+      "title": "Folder Structures and Naming Habits That Save Hours Every Month",
+      "summary": "A plain-English template for naming sequences, backups, exports, and client revisions without losing track of final files.",
+      "body": [
+        "Naming files \"final_v2_REAL_final.mp4\" catches up with every editor eventually. Date-stamping project folders (`YYYY-MM-DD_Client_Project`) keeps every asset sorted automatically across drives.",
+        "Separate raw media, audio stems, graphics, project files, and exports into top-level numbered subfolders (`01_Footage`, `02_Audio`, `03_Graphics`, `04_Project`, `05_Exports`).",
+        "Always duplicate your working timeline before making major structural cuts (`Seq_01_Rough`, `Seq_02_Lock`) so rolling back an experiment takes one click instead of an afternoon."
+      ],
+      "readTime": "4 min read",
+      "imageUrl": "/src/assets/images/creator_studio_about_1798198668034.jpg",
+      "visualVariant": "image",
+      "featured": false,
+      "publishedAt": "2026-09-26"
+    }
+  ],
+  "ads": [
+    {
+      "id": "ad-header-top",
+      "label": "Header Top Banner",
+      "locationDescription": "Subtle horizontal banner placed below the main navigation bar with generous separation.",
+      "formatLabel": "Leaderboard",
+      "dimensionsHint": "728 × 90 desktop · 320 × 50 mobile",
+      "enabled": true,
+      "desktopVisible": true,
+      "mobileVisible": false,
+      "providerNote": "Ready for approved Adsterra Native or Display banner snippet.",
+      "slotKey": "SLOT_HEADER_TOP"
+    },
+    {
+      "id": "ad-home-banner",
+      "label": "Homepage Mid Banner",
+      "locationDescription": "Spaced horizontal slot between featured portfolio work and free resources on the homepage.",
+      "formatLabel": "Wide Banner",
+      "dimensionsHint": "970 × 90 desktop · 320 × 100 mobile",
+      "enabled": true,
+      "desktopVisible": true,
+      "mobileVisible": true,
+      "providerNote": "Ready for approved Adsterra Display banner code.",
+      "slotKey": "SLOT_HOME_BANNER"
+    },
+    {
+      "id": "ad-sidebar",
+      "label": "Article & Resource Sidebar",
+      "locationDescription": "Sticky-safe vertical placement alongside resource guides and blog articles on desktop viewports.",
+      "formatLabel": "Rectangle",
+      "dimensionsHint": "300 × 250 or 300 × 600 desktop",
+      "enabled": true,
+      "desktopVisible": true,
+      "mobileVisible": false,
+      "providerNote": "Ready for approved Adsterra 300×250 container.",
+      "slotKey": "SLOT_SIDEBAR"
+    },
+    {
+      "id": "ad-content-middle",
+      "label": "In-Content Middle Slot",
+      "locationDescription": "Placed cleanly between content rows inside portfolios, resource hubs, and long-form guides.",
+      "formatLabel": "Native Responsive",
+      "dimensionsHint": "Fluid width · balanced height",
+      "enabled": true,
+      "desktopVisible": true,
+      "mobileVisible": true,
+      "providerNote": "Ready for approved Adsterra Native Bar widget.",
+      "slotKey": "SLOT_CONTENT_MIDDLE"
+    },
+    {
+      "id": "ad-mobile-banner",
+      "label": "Mobile Responsive Banner",
+      "locationDescription": "Non-overlapping inline banner rendered exclusively on smaller mobile screens.",
+      "formatLabel": "Mobile Banner",
+      "dimensionsHint": "320 × 50 or 320 × 100 mobile",
+      "enabled": true,
+      "desktopVisible": false,
+      "mobileVisible": true,
+      "providerNote": "Displayed only on mobile viewports above the footer.",
+      "slotKey": "SLOT_MOBILE_BANNER"
+    },
+    {
+      "id": "ad-footer",
+      "label": "Footer Pre-Band",
+      "locationDescription": "Clean horizontal placement positioned above the site footer with clear top and bottom margins.",
+      "formatLabel": "Footer Banner",
+      "dimensionsHint": "728 × 90 desktop · 320 × 50 mobile",
+      "enabled": true,
+      "desktopVisible": true,
+      "mobileVisible": true,
+      "providerNote": "Ready for approved Adsterra Display banner code.",
+      "slotKey": "SLOT_FOOTER"
+    }
+  ],
+  "submissions": []
+}
